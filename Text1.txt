@@ -1,0 +1,28 @@
+Test Data
+
+Create Local Repo command -   git init
+
+nano  student.txt
+
+ctrl +x
+
+nano new.txt - for create
+
+vi employee.txt - for create 
+
+:wq  --for exit 
+
+git status -- check files commited status 
+
+git add--- move to commit area
+
+git commit - m "added Files"
+
+git config --global user.name  "csswami09"   
+
+Git remote add origin https://github.com/csswami09/FirstRepo.git
+
+git commit -m "added"
+
+git push
+
